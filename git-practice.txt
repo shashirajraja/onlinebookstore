@@ -1,1 +1,2 @@
 Learning Git practically on AWS EC2
+I am learning staging and committing in Git.
